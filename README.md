@@ -25,22 +25,10 @@ Camadas:
 - Fragilidade Emergente
 
 Legenda:
-Limites da Bacia do Rio Taquari (UPG)
-Fragilidade (Potencial e Emergente):
-1 - Muito Fraca
-2 - Fraca
-3 - Média
-4 - Forte
-5 - Muito Forte
-_____________________
-Declividade Bruta:
-< 3° (Plano)
-3° - 8° (Suave)
-8° - 20° (Ondulado)
-> 20° (Forte/Escarpado)
-_____________________
-Águas Superficiais:
-Hidrografia (Corpos d'água)
+-Limites da Bacia do Rio Taquari (UPG)
+-Fragilidade (Potencial e Emergente): 1-Muito Fraca, 2-Fraca, 3-Média, 4-Forte, 5-Muito Forte
+-Declividade Bruta: < 3° (Plano), 3° - 8° (Suave), 8° - 20° (Ondulado) e > 20° (Forte/Escarpado)
+-Águas Superficiais: hidrografia (Corpos d'água)
 
 Tela do app:
 <img width="1866" height="946" alt="image" src="https://github.com/user-attachments/assets/f6bc761b-730b-4c99-aeca-bfa0d935ec8f" />

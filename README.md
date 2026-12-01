@@ -31,4 +31,6 @@ Legenda:
 - Águas Superficiais: hidrografia (Corpos d'água)
 
 Tela do app:
+<img width="1867" height="937" alt="image" src="https://github.com/user-attachments/assets/02465bae-bb59-43cb-815b-9b70512aa449" />
+
 <img width="1866" height="946" alt="image" src="https://github.com/user-attachments/assets/f6bc761b-730b-4c99-aeca-bfa0d935ec8f" />
